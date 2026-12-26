@@ -2,7 +2,7 @@
   "title": "RB-DLGPR: Anytime Hybrid Policy Search under Variable CPU Latency — Software and Experimental Data",
   "version": "1.4.0",
   "upload_type": "software",
-  "creators": [{"name":"Erkalkan, Ercan","affiliation":"Marmara University","orcid":"0000-0001-7503-5038"}],
+  "creators": [{"name":"Erkalkan, Ercan","affiliation":"Marmara University","orcid":"0000-0001-9259-7112"}],
   "description": "Reproducibility software and simulation logs for a hybrid genetic, particle swarm and actor–critic scheduler. Includes 9,170 runs, 496,400 interval records, the locked experimental protocol, and statistical analysis scripts. Additional exploratory analyses are separated under revision/.",
   "keywords":["reinforcement learning","particle swarm optimization","genetic algorithm","anytime algorithms","adaptive conformal inference"],
   "access_right":"open",
