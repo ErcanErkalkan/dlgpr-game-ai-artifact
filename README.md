@@ -1,5 +1,7 @@
 # RB-DLGPR v1.4.0
 
+**Archived software and data** · [Zenodo v1.4.0](https://doi.org/10.5281/zenodo.25651030) · [Archived commit](https://github.com/ErcanErkalkan/dlgpr-game-ai-artifact/commit/93b8285832f43b237f416dbcc479e838551a7d9b)
+
 Research software and simulation data for *Anytime Hybrid Policy Search under Variable CPU Latency: Policy Quality, Utilization, and Deadline Overruns* by Ercan Erkalkan, Marmara University.
 
 This branch preserves the R4 experiment with 8,450 primary and 720 pre-locked secondary runs. The 496,400 interval records include 216,000 timed intervals on one workstation. R5 adds exploratory analyses. The earlier v0.6.0 archive has different experiments and its DOI does not identify this version.
