@@ -1,0 +1,132 @@
+{
+  "calibration_seeds": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005
+  ],
+  "pilot_envs": [
+    "MiniGrid-LavaGapS5-v0",
+    "Acrobot-v1",
+    "Tactical-Grid-Treasure-v2"
+  ],
+  "pilot_env_norm_bounds": {
+    "MiniGrid-LavaGapS5-v0": [0.0, 1.0],
+    "Acrobot-v1": [-500.0, -50.0],
+    "Tactical-Grid-Treasure-v2": [-0.5, 1.3]
+  },
+  "grid_size_per_baseline": 9,
+  "grids": {
+    "GA-Only": [
+      {"sigma_0": 0.08, "p_c": 0.70},
+      {"sigma_0": 0.08, "p_c": 0.85},
+      {"sigma_0": 0.08, "p_c": 0.95},
+      {"sigma_0": 0.15, "p_c": 0.70},
+      {"sigma_0": 0.15, "p_c": 0.85},
+      {"sigma_0": 0.15, "p_c": 0.95},
+      {"sigma_0": 0.25, "p_c": 0.70},
+      {"sigma_0": 0.25, "p_c": 0.85},
+      {"sigma_0": 0.25, "p_c": 0.95}
+    ],
+    "PSO-Only": [
+      {"chi": 0.60, "v_max": 0.25},
+      {"chi": 0.60, "v_max": 0.50},
+      {"chi": 0.60, "v_max": 0.80},
+      {"chi": 0.7298, "v_max": 0.25},
+      {"chi": 0.7298, "v_max": 0.50},
+      {"chi": 0.7298, "v_max": 0.80},
+      {"chi": 0.85, "v_max": 0.25},
+      {"chi": 0.85, "v_max": 0.50},
+      {"chi": 0.85, "v_max": 0.80}
+    ],
+    "RL-A2C-Only": [
+      {"lr_actor": 0.001, "ent_start": 0.005},
+      {"lr_actor": 0.001, "ent_start": 0.02},
+      {"lr_actor": 0.001, "ent_start": 0.05},
+      {"lr_actor": 0.003, "ent_start": 0.005},
+      {"lr_actor": 0.003, "ent_start": 0.02},
+      {"lr_actor": 0.003, "ent_start": 0.05},
+      {"lr_actor": 0.006, "ent_start": 0.005},
+      {"lr_actor": 0.006, "ent_start": 0.02},
+      {"lr_actor": 0.006, "ent_start": 0.05}
+    ],
+    "PPO-Matched": [
+      {"lr": 0.001, "clip_eps": 0.1},
+      {"lr": 0.001, "clip_eps": 0.2},
+      {"lr": 0.001, "clip_eps": 0.3},
+      {"lr": 0.003, "clip_eps": 0.1},
+      {"lr": 0.003, "clip_eps": 0.2},
+      {"lr": 0.003, "clip_eps": 0.3},
+      {"lr": 0.006, "clip_eps": 0.1},
+      {"lr": 0.006, "clip_eps": 0.2},
+      {"lr": 0.006, "clip_eps": 0.3}
+    ],
+    "ERL": [
+      {"sync_every": 1, "rl_lr_actor": 0.001},
+      {"sync_every": 1, "rl_lr_actor": 0.003},
+      {"sync_every": 1, "rl_lr_actor": 0.006},
+      {"sync_every": 2, "rl_lr_actor": 0.001},
+      {"sync_every": 2, "rl_lr_actor": 0.003},
+      {"sync_every": 2, "rl_lr_actor": 0.006},
+      {"sync_every": 4, "rl_lr_actor": 0.001},
+      {"sync_every": 4, "rl_lr_actor": 0.003},
+      {"sync_every": 4, "rl_lr_actor": 0.006}
+    ],
+    "CEM-RL": [
+      {"sigma_init": 0.10, "rl_lr_actor": 0.001},
+      {"sigma_init": 0.10, "rl_lr_actor": 0.003},
+      {"sigma_init": 0.10, "rl_lr_actor": 0.006},
+      {"sigma_init": 0.20, "rl_lr_actor": 0.001},
+      {"sigma_init": 0.20, "rl_lr_actor": 0.003},
+      {"sigma_init": 0.20, "rl_lr_actor": 0.006},
+      {"sigma_init": 0.35, "rl_lr_actor": 0.001},
+      {"sigma_init": 0.35, "rl_lr_actor": 0.003},
+      {"sigma_init": 0.35, "rl_lr_actor": 0.006}
+    ],
+    "OpenAI-ES": [
+      {"sigma": 0.05, "lr": 0.01},
+      {"sigma": 0.05, "lr": 0.03},
+      {"sigma": 0.05, "lr": 0.06},
+      {"sigma": 0.10, "lr": 0.01},
+      {"sigma": 0.10, "lr": 0.03},
+      {"sigma": 0.10, "lr": 0.06},
+      {"sigma": 0.20, "lr": 0.01},
+      {"sigma": 0.20, "lr": 0.03},
+      {"sigma": 0.20, "lr": 0.06}
+    ],
+    "SW-UCB": [
+      {"window_len": 15, "c_ucb": 0.25},
+      {"window_len": 15, "c_ucb": 0.50},
+      {"window_len": 15, "c_ucb": 1.00},
+      {"window_len": 30, "c_ucb": 0.25},
+      {"window_len": 30, "c_ucb": 0.50},
+      {"window_len": 30, "c_ucb": 1.00},
+      {"window_len": 50, "c_ucb": 0.25},
+      {"window_len": 50, "c_ucb": 0.50},
+      {"window_len": 50, "c_ucb": 1.00}
+    ],
+    "FRR-MAB": [
+      {"window_len": 15, "c_ucb": 0.25},
+      {"window_len": 15, "c_ucb": 0.50},
+      {"window_len": 15, "c_ucb": 1.00},
+      {"window_len": 30, "c_ucb": 0.25},
+      {"window_len": 30, "c_ucb": 0.50},
+      {"window_len": 30, "c_ucb": 1.00},
+      {"window_len": 50, "c_ucb": 0.25},
+      {"window_len": 50, "c_ucb": 0.50},
+      {"window_len": 50, "c_ucb": 1.00}
+    ],
+    "Thompson-Beta": [
+      {"gamma_d": 0.80, "prior_strength": 0.5},
+      {"gamma_d": 0.80, "prior_strength": 1.0},
+      {"gamma_d": 0.80, "prior_strength": 2.0},
+      {"gamma_d": 0.90, "prior_strength": 0.5},
+      {"gamma_d": 0.90, "prior_strength": 1.0},
+      {"gamma_d": 0.90, "prior_strength": 2.0},
+      {"gamma_d": 0.98, "prior_strength": 0.5},
+      {"gamma_d": 0.98, "prior_strength": 1.0},
+      {"gamma_d": 0.98, "prior_strength": 2.0}
+    ]
+  }
+}

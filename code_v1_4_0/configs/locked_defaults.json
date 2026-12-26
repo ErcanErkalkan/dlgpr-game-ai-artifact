@@ -1,0 +1,49 @@
+{
+  "version": "1.1.0",
+  "policy": {
+    "hidden_dim": 24,
+    "c_max": 5.0
+  },
+  "operators": {
+    "p_ga": 16,
+    "p_pso": 12,
+    "k_ga": 2,
+    "k_pso": 2,
+    "k_rl": 2,
+    "k_eval": 3
+  },
+  "scheduler": {
+    "gamma_d": 0.9,
+    "c_ucb": 0.5,
+    "lambda_ctx": 0.15
+  },
+  "handoff": {
+    "tau_gate": 0.5,
+    "d_min": 0.05,
+    "h_sync": 3,
+    "gated": true
+  },
+  "guard": {
+    "window_size": 100,
+    "n_min": 10,
+    "eta_aci": 0.02,
+    "alpha_targets": [
+      0.01,
+      0.05,
+      0.1
+    ]
+  },
+  "seeds": {
+    "calibration": [
+      9001,
+      9002,
+      9003,
+      9004,
+      9005
+    ],
+    "eval_start": 1000,
+    "eval_count": 30,
+    "test_start": 50000,
+    "test_count": 20
+  }
+}

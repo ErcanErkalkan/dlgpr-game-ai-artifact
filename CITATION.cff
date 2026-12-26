@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-title: "DLGPR: Charged-Time Compute-Budgeted GA-PSO-RL Scheduler for Game AI"
-message: "If you use this revision package, please cite the associated manuscript or repository."
+message: "Please cite the version of this software used in your analysis."
+title: "RB-DLGPR: Anytime Hybrid Policy Search under Variable CPU Latency"
+version: "1.4.0"
 type: software
 authors:
   - family-names: Erkalkan
     given-names: Ercan
-year: 2026
-version: 0.6.0
-doi: "10.5281/zenodo.20447918"
-repository-code: "https://github.com/ErcanErkalkan/dlgpr-game-ai-artifact/tree/v0.6.0"
+    affiliation: Marmara University
+    orcid: "https://orcid.org/0000-0001-7503-5038"
+repository-code: "https://github.com/ErcanErkalkan/dlgpr-game-ai-artifact/tree/rb-dlgpr-v1.4.0"
 license: MIT

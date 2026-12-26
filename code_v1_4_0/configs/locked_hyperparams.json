@@ -1,0 +1,1334 @@
+{
+  "_metadata": {
+    "calibration_seeds": [
+      9001,
+      9002,
+      9003,
+      9004,
+      9005
+    ],
+    "pilot_envs": [
+      "MiniGrid-LavaGapS5-v0",
+      "Acrobot-v1",
+      "Tactical-Grid-Treasure-v2"
+    ],
+    "grid_size_per_baseline": 9,
+    "n_intervals": 20,
+    "budget_rollouts": 18,
+    "selection_criterion": "mean_normalized_anytime_auc_across_3_pilot_envs",
+    "rb_dlgpr_tuning": "NONE (strictly locked to Stage 2 defaults)",
+    "elapsed_seconds": 2275.91
+  },
+  "baselines": {
+    "GA-Only": {
+      "best_hyperparams": {
+        "sigma_0": 0.25,
+        "p_c": 0.85
+      },
+      "calibration_mean_norm_auc": 0.393513,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.269184,
+        "Acrobot-v1": -132.624,
+        "Tactical-Grid-Treasure-v2": -0.329064
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "sigma_0": 0.08,
+            "p_c": 0.7
+          },
+          "mean_norm_auc": 0.36132,
+          "mean_raw_auc": -41.312139,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.175638,
+            "Acrobot-v1": -123.742,
+            "Tactical-Grid-Treasure-v2": -0.370054
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.08,
+            "p_c": 0.85
+          },
+          "mean_norm_auc": 0.368144,
+          "mean_raw_auc": -40.582701,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.187963,
+            "Acrobot-v1": -121.572,
+            "Tactical-Grid-Treasure-v2": -0.364067
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.08,
+            "p_c": 0.95
+          },
+          "mean_norm_auc": 0.356033,
+          "mean_raw_auc": -53.970749,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.218817,
+            "Acrobot-v1": -161.807,
+            "Tactical-Grid-Treasure-v2": -0.324065
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.15,
+            "p_c": 0.7
+          },
+          "mean_norm_auc": 0.357259,
+          "mean_raw_auc": -41.909992,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.13299,
+            "Acrobot-v1": -125.555,
+            "Tactical-Grid-Treasure-v2": -0.307965
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.15,
+            "p_c": 0.85
+          },
+          "mean_norm_auc": 0.357985,
+          "mean_raw_auc": -47.038061,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.206358,
+            "Acrobot-v1": -140.946,
+            "Tactical-Grid-Treasure-v2": -0.374541
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.15,
+            "p_c": 0.95
+          },
+          "mean_norm_auc": 0.35714,
+          "mean_raw_auc": -48.831666,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.194955,
+            "Acrobot-v1": -146.353,
+            "Tactical-Grid-Treasure-v2": -0.336952
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.25,
+            "p_c": 0.7
+          },
+          "mean_norm_auc": 0.362807,
+          "mean_raw_auc": -41.460478,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.171744,
+            "Acrobot-v1": -124.2,
+            "Tactical-Grid-Treasure-v2": -0.353179
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.25,
+            "p_c": 0.85
+          },
+          "mean_norm_auc": 0.393513,
+          "mean_raw_auc": -44.22796,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.269184,
+            "Acrobot-v1": -132.624,
+            "Tactical-Grid-Treasure-v2": -0.329064
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_0": 0.25,
+            "p_c": 0.95
+          },
+          "mean_norm_auc": 0.371842,
+          "mean_raw_auc": -44.515195,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.21026,
+            "Acrobot-v1": -133.419,
+            "Tactical-Grid-Treasure-v2": -0.336846
+          }
+        }
+      ]
+    },
+    "PSO-Only": {
+      "best_hyperparams": {
+        "chi": 0.85,
+        "v_max": 0.8
+      },
+      "calibration_mean_norm_auc": 0.41445,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.326468,
+        "Acrobot-v1": -126.166,
+        "Tactical-Grid-Treasure-v2": -0.344947
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "chi": 0.6,
+            "v_max": 0.25
+          },
+          "mean_norm_auc": 0.330175,
+          "mean_raw_auc": -50.087561,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.096126,
+            "Acrobot-v1": -150.069,
+            "Tactical-Grid-Treasure-v2": -0.289808
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.6,
+            "v_max": 0.5
+          },
+          "mean_norm_auc": 0.38373,
+          "mean_raw_auc": -42.413553,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.234174,
+            "Acrobot-v1": -127.134,
+            "Tactical-Grid-Treasure-v2": -0.340833
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.6,
+            "v_max": 0.8
+          },
+          "mean_norm_auc": 0.383475,
+          "mean_raw_auc": -42.893258,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.237297,
+            "Acrobot-v1": -128.575,
+            "Tactical-Grid-Treasure-v2": -0.34207
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.7298,
+            "v_max": 0.25
+          },
+          "mean_norm_auc": 0.389906,
+          "mean_raw_auc": -41.812769,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.236532,
+            "Acrobot-v1": -125.356,
+            "Tactical-Grid-Treasure-v2": -0.31884
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.7298,
+            "v_max": 0.5
+          },
+          "mean_norm_auc": 0.395659,
+          "mean_raw_auc": -41.305083,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.275144,
+            "Acrobot-v1": -123.827,
+            "Tactical-Grid-Treasure-v2": -0.363393
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.7298,
+            "v_max": 0.8
+          },
+          "mean_norm_auc": 0.405298,
+          "mean_raw_auc": -41.123233,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.293221,
+            "Acrobot-v1": -123.317,
+            "Tactical-Grid-Treasure-v2": -0.345919
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.85,
+            "v_max": 0.25
+          },
+          "mean_norm_auc": 0.374706,
+          "mean_raw_auc": -45.925402,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.256497,
+            "Acrobot-v1": -137.645,
+            "Tactical-Grid-Treasure-v2": -0.387703
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.85,
+            "v_max": 0.5
+          },
+          "mean_norm_auc": 0.40021,
+          "mean_raw_auc": -40.769691,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.276446,
+            "Acrobot-v1": -122.238,
+            "Tactical-Grid-Treasure-v2": -0.347519
+          }
+        },
+        {
+          "hyperparams": {
+            "chi": 0.85,
+            "v_max": 0.8
+          },
+          "mean_norm_auc": 0.41445,
+          "mean_raw_auc": -42.061493,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.326468,
+            "Acrobot-v1": -126.166,
+            "Tactical-Grid-Treasure-v2": -0.344947
+          }
+        }
+      ]
+    },
+    "RL-A2C-Only": {
+      "best_hyperparams": {
+        "lr_actor": 0.006,
+        "ent_start": 0.02
+      },
+      "calibration_mean_norm_auc": 0.367129,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.360497,
+        "Acrobot-v1": -205.211,
+        "Tactical-Grid-Treasure-v2": -0.345552
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "lr_actor": 0.001,
+            "ent_start": 0.005
+          },
+          "mean_norm_auc": 0.139658,
+          "mean_raw_auc": -110.196253,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.031832,
+            "Acrobot-v1": -330.138,
+            "Tactical-Grid-Treasure-v2": -0.482591
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.001,
+            "ent_start": 0.02
+          },
+          "mean_norm_auc": 0.1515,
+          "mean_raw_auc": -110.770989,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.075826,
+            "Acrobot-v1": -331.898,
+            "Tactical-Grid-Treasure-v2": -0.490794
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.001,
+            "ent_start": 0.05
+          },
+          "mean_norm_auc": 0.143782,
+          "mean_raw_auc": -108.161773,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.021128,
+            "Acrobot-v1": -324.041,
+            "Tactical-Grid-Treasure-v2": -0.465446
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.003,
+            "ent_start": 0.005
+          },
+          "mean_norm_auc": 0.238642,
+          "mean_raw_auc": -105.821798,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.237991,
+            "Acrobot-v1": -317.333,
+            "Tactical-Grid-Treasure-v2": -0.370384
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.003,
+            "ent_start": 0.02
+          },
+          "mean_norm_auc": 0.294341,
+          "mean_raw_auc": -80.466253,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.250263,
+            "Acrobot-v1": -241.253,
+            "Tactical-Grid-Treasure-v2": -0.396022
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.003,
+            "ent_start": 0.05
+          },
+          "mean_norm_auc": 0.167123,
+          "mean_raw_auc": -123.921167,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.1551,
+            "Acrobot-v1": -371.528,
+            "Tactical-Grid-Treasure-v2": -0.390602
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.006,
+            "ent_start": 0.005
+          },
+          "mean_norm_auc": 0.350179,
+          "mean_raw_auc": -85.575959,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.375283,
+            "Acrobot-v1": -256.846,
+            "Tactical-Grid-Treasure-v2": -0.257159
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.006,
+            "ent_start": 0.02
+          },
+          "mean_norm_auc": 0.367129,
+          "mean_raw_auc": -68.398685,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.360497,
+            "Acrobot-v1": -205.211,
+            "Tactical-Grid-Treasure-v2": -0.345552
+          }
+        },
+        {
+          "hyperparams": {
+            "lr_actor": 0.006,
+            "ent_start": 0.05
+          },
+          "mean_norm_auc": 0.35855,
+          "mean_raw_auc": -84.001351,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.417102,
+            "Acrobot-v1": -252.115,
+            "Tactical-Grid-Treasure-v2": -0.306155
+          }
+        }
+      ]
+    },
+    "PPO-Matched": {
+      "best_hyperparams": {
+        "lr": 0.003,
+        "clip_eps": 0.3
+      },
+      "calibration_mean_norm_auc": 0.315378,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.441182,
+        "Acrobot-v1": -314.211,
+        "Tactical-Grid-Treasure-v2": -0.334244
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "lr": 0.001,
+            "clip_eps": 0.1
+          },
+          "mean_norm_auc": 0.096253,
+          "mean_raw_auc": -147.021022,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.113567,
+            "Acrobot-v1": -440.755,
+            "Tactical-Grid-Treasure-v2": -0.421632
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.001,
+            "clip_eps": 0.2
+          },
+          "mean_norm_auc": 0.09707,
+          "mean_raw_auc": -146.224643,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.110702,
+            "Acrobot-v1": -438.363,
+            "Tactical-Grid-Treasure-v2": -0.421632
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.001,
+            "clip_eps": 0.3
+          },
+          "mean_norm_auc": 0.09707,
+          "mean_raw_auc": -146.224643,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.110702,
+            "Acrobot-v1": -438.363,
+            "Tactical-Grid-Treasure-v2": -0.421632
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.003,
+            "clip_eps": 0.1
+          },
+          "mean_norm_auc": 0.304875,
+          "mean_raw_auc": -102.979517,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.419769,
+            "Acrobot-v1": -308.985,
+            "Tactical-Grid-Treasure-v2": -0.373321
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.003,
+            "clip_eps": 0.2
+          },
+          "mean_norm_auc": 0.297663,
+          "mean_raw_auc": -102.150058,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.360669,
+            "Acrobot-v1": -306.495,
+            "Tactical-Grid-Treasure-v2": -0.315843
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.003,
+            "clip_eps": 0.3
+          },
+          "mean_norm_auc": 0.315378,
+          "mean_raw_auc": -104.701354,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.441182,
+            "Acrobot-v1": -314.211,
+            "Tactical-Grid-Treasure-v2": -0.334244
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.006,
+            "clip_eps": 0.1
+          },
+          "mean_norm_auc": 0.268965,
+          "mean_raw_auc": -128.938527,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.396235,
+            "Acrobot-v1": -386.999,
+            "Tactical-Grid-Treasure-v2": -0.212817
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.006,
+            "clip_eps": 0.2
+          },
+          "mean_norm_auc": 0.296625,
+          "mean_raw_auc": -111.48585,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.397056,
+            "Acrobot-v1": -334.58,
+            "Tactical-Grid-Treasure-v2": -0.274606
+          }
+        },
+        {
+          "hyperparams": {
+            "lr": 0.006,
+            "clip_eps": 0.3
+          },
+          "mean_norm_auc": 0.225223,
+          "mean_raw_auc": -129.255715,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.267037,
+            "Acrobot-v1": -387.821,
+            "Tactical-Grid-Treasure-v2": -0.213181
+          }
+        }
+      ]
+    },
+    "ERL": {
+      "best_hyperparams": {
+        "sync_every": 2,
+        "rl_lr_actor": 0.006
+      },
+      "calibration_mean_norm_auc": 0.324807,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.141585,
+        "Acrobot-v1": -149.478,
+        "Tactical-Grid-Treasure-v2": -0.402984
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "sync_every": 1,
+            "rl_lr_actor": 0.001
+          },
+          "mean_norm_auc": 0.291945,
+          "mean_raw_auc": -56.759101,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.08334,
+            "Acrobot-v1": -169.967,
+            "Tactical-Grid-Treasure-v2": -0.393642
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 1,
+            "rl_lr_actor": 0.003
+          },
+          "mean_norm_auc": 0.297156,
+          "mean_raw_auc": -55.126801,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.099141,
+            "Acrobot-v1": -165.066,
+            "Tactical-Grid-Treasure-v2": -0.413545
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 1,
+            "rl_lr_actor": 0.006
+          },
+          "mean_norm_auc": 0.322315,
+          "mean_raw_auc": -49.917589,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.141477,
+            "Acrobot-v1": -149.478,
+            "Tactical-Grid-Treasure-v2": -0.416245
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 2,
+            "rl_lr_actor": 0.001
+          },
+          "mean_norm_auc": 0.287694,
+          "mean_raw_auc": -56.766753,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.08334,
+            "Acrobot-v1": -169.967,
+            "Tactical-Grid-Treasure-v2": -0.416599
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 2,
+            "rl_lr_actor": 0.003
+          },
+          "mean_norm_auc": 0.293824,
+          "mean_raw_auc": -55.132799,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.099141,
+            "Acrobot-v1": -165.066,
+            "Tactical-Grid-Treasure-v2": -0.431539
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 2,
+            "rl_lr_actor": 0.006
+          },
+          "mean_norm_auc": 0.324807,
+          "mean_raw_auc": -49.913133,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.141585,
+            "Acrobot-v1": -149.478,
+            "Tactical-Grid-Treasure-v2": -0.402984
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 4,
+            "rl_lr_actor": 0.001
+          },
+          "mean_norm_auc": 0.287694,
+          "mean_raw_auc": -56.766753,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.08334,
+            "Acrobot-v1": -169.967,
+            "Tactical-Grid-Treasure-v2": -0.416599
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 4,
+            "rl_lr_actor": 0.003
+          },
+          "mean_norm_auc": 0.293824,
+          "mean_raw_auc": -55.132799,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.099141,
+            "Acrobot-v1": -165.066,
+            "Tactical-Grid-Treasure-v2": -0.431539
+          }
+        },
+        {
+          "hyperparams": {
+            "sync_every": 4,
+            "rl_lr_actor": 0.006
+          },
+          "mean_norm_auc": 0.323861,
+          "mean_raw_auc": -49.914079,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.138747,
+            "Acrobot-v1": -149.478,
+            "Tactical-Grid-Treasure-v2": -0.402984
+          }
+        }
+      ]
+    },
+    "CEM-RL": {
+      "best_hyperparams": {
+        "sigma_init": 0.2,
+        "rl_lr_actor": 0.003
+      },
+      "calibration_mean_norm_auc": 0.259502,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.091464,
+        "Acrobot-v1": -201.224,
+        "Tactical-Grid-Treasure-v2": -0.458427
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "sigma_init": 0.1,
+            "rl_lr_actor": 0.001
+          },
+          "mean_norm_auc": 0.204662,
+          "mean_raw_auc": -80.606753,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.0,
+            "Acrobot-v1": -241.391,
+            "Tactical-Grid-Treasure-v2": -0.42926
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.1,
+            "rl_lr_actor": 0.003
+          },
+          "mean_norm_auc": 0.219027,
+          "mean_raw_auc": -74.323361,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.0,
+            "Acrobot-v1": -222.543,
+            "Tactical-Grid-Treasure-v2": -0.427082
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.1,
+            "rl_lr_actor": 0.006
+          },
+          "mean_norm_auc": 0.186773,
+          "mean_raw_auc": -93.000452,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.015471,
+            "Acrobot-v1": -278.612,
+            "Tactical-Grid-Treasure-v2": -0.404828
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.2,
+            "rl_lr_actor": 0.001
+          },
+          "mean_norm_auc": 0.21305,
+          "mean_raw_auc": -86.960652,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.074355,
+            "Acrobot-v1": -260.515,
+            "Tactical-Grid-Treasure-v2": -0.441311
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.2,
+            "rl_lr_actor": 0.003
+          },
+          "mean_norm_auc": 0.259502,
+          "mean_raw_auc": -67.196988,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.091464,
+            "Acrobot-v1": -201.224,
+            "Tactical-Grid-Treasure-v2": -0.458427
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.2,
+            "rl_lr_actor": 0.006
+          },
+          "mean_norm_auc": 0.256693,
+          "mean_raw_auc": -71.194644,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.100059,
+            "Acrobot-v1": -213.243,
+            "Tactical-Grid-Treasure-v2": -0.44099
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.35,
+            "rl_lr_actor": 0.001
+          },
+          "mean_norm_auc": 0.245958,
+          "mean_raw_auc": -79.810793,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.108837,
+            "Acrobot-v1": -239.13,
+            "Tactical-Grid-Treasure-v2": -0.411216
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.35,
+            "rl_lr_actor": 0.003
+          },
+          "mean_norm_auc": 0.242907,
+          "mean_raw_auc": -80.996542,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.096381,
+            "Acrobot-v1": -242.695,
+            "Tactical-Grid-Treasure-v2": -0.391007
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma_init": 0.35,
+            "rl_lr_actor": 0.006
+          },
+          "mean_norm_auc": 0.243294,
+          "mean_raw_auc": -76.460723,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.083919,
+            "Acrobot-v1": -229.045,
+            "Tactical-Grid-Treasure-v2": -0.421087
+          }
+        }
+      ]
+    },
+    "OpenAI-ES": {
+      "best_hyperparams": {
+        "sigma": 0.2,
+        "lr": 0.01
+      },
+      "calibration_mean_norm_auc": 0.307982,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.116676,
+        "Acrobot-v1": -160.083,
+        "Tactical-Grid-Treasure-v2": -0.406582
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "sigma": 0.05,
+            "lr": 0.01
+          },
+          "mean_norm_auc": 0.157079,
+          "mean_raw_auc": -102.309539,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.011028,
+            "Acrobot-v1": -306.494,
+            "Tactical-Grid-Treasure-v2": -0.445646
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.05,
+            "lr": 0.03
+          },
+          "mean_norm_auc": 0.160342,
+          "mean_raw_auc": -105.582384,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.018069,
+            "Acrobot-v1": -316.364,
+            "Tactical-Grid-Treasure-v2": -0.401221
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.05,
+            "lr": 0.06
+          },
+          "mean_norm_auc": 0.173603,
+          "mean_raw_auc": -106.86947,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.063711,
+            "Acrobot-v1": -320.276,
+            "Tactical-Grid-Treasure-v2": -0.396122
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.1,
+            "lr": 0.01
+          },
+          "mean_norm_auc": 0.212915,
+          "mean_raw_auc": -90.760054,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.084632,
+            "Acrobot-v1": -271.95,
+            "Tactical-Grid-Treasure-v2": -0.414794
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.1,
+            "lr": 0.03
+          },
+          "mean_norm_auc": 0.248129,
+          "mean_raw_auc": -76.422279,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.091914,
+            "Acrobot-v1": -228.949,
+            "Tactical-Grid-Treasure-v2": -0.409752
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.1,
+            "lr": 0.06
+          },
+          "mean_norm_auc": 0.272771,
+          "mean_raw_auc": -72.087,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.123699,
+            "Acrobot-v1": -215.999,
+            "Tactical-Grid-Treasure-v2": -0.3857
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.2,
+            "lr": 0.01
+          },
+          "mean_norm_auc": 0.307982,
+          "mean_raw_auc": -53.457635,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.116676,
+            "Acrobot-v1": -160.083,
+            "Tactical-Grid-Treasure-v2": -0.406582
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.2,
+            "lr": 0.03
+          },
+          "mean_norm_auc": 0.294268,
+          "mean_raw_auc": -63.896813,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.152724,
+            "Acrobot-v1": -191.423,
+            "Tactical-Grid-Treasure-v2": -0.420164
+          }
+        },
+        {
+          "hyperparams": {
+            "sigma": 0.2,
+            "lr": 0.06
+          },
+          "mean_norm_auc": 0.305146,
+          "mean_raw_auc": -61.924507,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.170526,
+            "Acrobot-v1": -185.527,
+            "Tactical-Grid-Treasure-v2": -0.417048
+          }
+        }
+      ]
+    },
+    "SW-UCB": {
+      "best_hyperparams": {
+        "window_len": 15,
+        "c_ucb": 0.25
+      },
+      "calibration_mean_norm_auc": 0.309066,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.122013,
+        "Acrobot-v1": -163.202,
+        "Tactical-Grid-Treasure-v2": -0.397857
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "window_len": 15,
+            "c_ucb": 0.25
+          },
+          "mean_norm_auc": 0.309066,
+          "mean_raw_auc": -54.492615,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.122013,
+            "Acrobot-v1": -163.202,
+            "Tactical-Grid-Treasure-v2": -0.397857
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 15,
+            "c_ucb": 0.5
+          },
+          "mean_norm_auc": 0.303071,
+          "mean_raw_auc": -52.529274,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.084438,
+            "Acrobot-v1": -157.286,
+            "Tactical-Grid-Treasure-v2": -0.386261
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 15,
+            "c_ucb": 1.0
+          },
+          "mean_norm_auc": 0.305472,
+          "mean_raw_auc": -48.097585,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.055248,
+            "Acrobot-v1": -143.974,
+            "Tactical-Grid-Treasure-v2": -0.374002
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 30,
+            "c_ucb": 0.25
+          },
+          "mean_norm_auc": 0.302918,
+          "mean_raw_auc": -58.172265,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.125682,
+            "Acrobot-v1": -174.249,
+            "Tactical-Grid-Treasure-v2": -0.393476
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 30,
+            "c_ucb": 0.5
+          },
+          "mean_norm_auc": 0.289098,
+          "mean_raw_auc": -60.549328,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.096927,
+            "Acrobot-v1": -181.357,
+            "Tactical-Grid-Treasure-v2": -0.387912
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 30,
+            "c_ucb": 1.0
+          },
+          "mean_norm_auc": 0.301201,
+          "mean_raw_auc": -51.809887,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.072026,
+            "Acrobot-v1": -155.119,
+            "Tactical-Grid-Treasure-v2": -0.382688
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 50,
+            "c_ucb": 0.25
+          },
+          "mean_norm_auc": 0.303483,
+          "mean_raw_auc": -59.370364,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.131655,
+            "Acrobot-v1": -177.856,
+            "Tactical-Grid-Treasure-v2": -0.386748
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 50,
+            "c_ucb": 0.5
+          },
+          "mean_norm_auc": 0.305889,
+          "mean_raw_auc": -56.351291,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.104829,
+            "Acrobot-v1": -168.797,
+            "Tactical-Grid-Treasure-v2": -0.361702
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 50,
+            "c_ucb": 1.0
+          },
+          "mean_norm_auc": 0.296128,
+          "mean_raw_auc": -50.694917,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.053544,
+            "Acrobot-v1": -151.748,
+            "Tactical-Grid-Treasure-v2": -0.390296
+          }
+        }
+      ]
+    },
+    "FRR-MAB": {
+      "best_hyperparams": {
+        "window_len": 15,
+        "c_ucb": 1.0
+      },
+      "calibration_mean_norm_auc": 0.309455,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.113556,
+        "Acrobot-v1": -169.824,
+        "Tactical-Grid-Treasure-v2": -0.35405
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "window_len": 15,
+            "c_ucb": 0.25
+          },
+          "mean_norm_auc": 0.266881,
+          "mean_raw_auc": -67.137313,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.075606,
+            "Acrobot-v1": -201.097,
+            "Tactical-Grid-Treasure-v2": -0.390545
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 15,
+            "c_ucb": 0.5
+          },
+          "mean_norm_auc": 0.264121,
+          "mean_raw_auc": -67.873665,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.070578,
+            "Acrobot-v1": -203.304,
+            "Tactical-Grid-Treasure-v2": -0.387572
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 15,
+            "c_ucb": 1.0
+          },
+          "mean_norm_auc": 0.309455,
+          "mean_raw_auc": -56.688165,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.113556,
+            "Acrobot-v1": -169.824,
+            "Tactical-Grid-Treasure-v2": -0.35405
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 30,
+            "c_ucb": 0.25
+          },
+          "mean_norm_auc": 0.273599,
+          "mean_raw_auc": -63.197996,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.050718,
+            "Acrobot-v1": -189.288,
+            "Tactical-Grid-Treasure-v2": -0.356706
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 30,
+            "c_ucb": 0.5
+          },
+          "mean_norm_auc": 0.279326,
+          "mean_raw_auc": -62.394144,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.085338,
+            "Acrobot-v1": -186.87,
+            "Tactical-Grid-Treasure-v2": -0.39777
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 30,
+            "c_ucb": 1.0
+          },
+          "mean_norm_auc": 0.280662,
+          "mean_raw_auc": -64.922691,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.099468,
+            "Acrobot-v1": -194.482,
+            "Tactical-Grid-Treasure-v2": -0.385542
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 50,
+            "c_ucb": 0.25
+          },
+          "mean_norm_auc": 0.292314,
+          "mean_raw_auc": -58.806394,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.100203,
+            "Acrobot-v1": -176.122,
+            "Tactical-Grid-Treasure-v2": -0.397384
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 50,
+            "c_ucb": 0.5
+          },
+          "mean_norm_auc": 0.29433,
+          "mean_raw_auc": -56.552383,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.099882,
+            "Acrobot-v1": -169.344,
+            "Tactical-Grid-Treasure-v2": -0.413032
+          }
+        },
+        {
+          "hyperparams": {
+            "window_len": 50,
+            "c_ucb": 1.0
+          },
+          "mean_norm_auc": 0.265758,
+          "mean_raw_auc": -68.730336,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.090762,
+            "Acrobot-v1": -205.877,
+            "Tactical-Grid-Treasure-v2": -0.404769
+          }
+        }
+      ]
+    },
+    "Thompson-Beta": {
+      "best_hyperparams": {
+        "gamma_d": 0.8,
+        "prior_strength": 2.0
+      },
+      "calibration_mean_norm_auc": 0.333525,
+      "per_env_mean_auc": {
+        "MiniGrid-LavaGapS5-v0": 0.112092,
+        "Acrobot-v1": -133.953,
+        "Tactical-Grid-Treasure-v2": -0.364916
+      },
+      "all_candidates": [
+        {
+          "hyperparams": {
+            "gamma_d": 0.8,
+            "prior_strength": 0.5
+          },
+          "mean_norm_auc": 0.31402,
+          "mean_raw_auc": -55.496579,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.126801,
+            "Acrobot-v1": -166.249,
+            "Tactical-Grid-Treasure-v2": -0.367537
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.8,
+            "prior_strength": 1.0
+          },
+          "mean_norm_auc": 0.299765,
+          "mean_raw_auc": -54.406486,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.066168,
+            "Acrobot-v1": -162.937,
+            "Tactical-Grid-Treasure-v2": -0.348626
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.8,
+            "prior_strength": 2.0
+          },
+          "mean_norm_auc": 0.333525,
+          "mean_raw_auc": -44.735275,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.112092,
+            "Acrobot-v1": -133.953,
+            "Tactical-Grid-Treasure-v2": -0.364916
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.9,
+            "prior_strength": 0.5
+          },
+          "mean_norm_auc": 0.300808,
+          "mean_raw_auc": -53.293915,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.102944,
+            "Acrobot-v1": -159.562,
+            "Tactical-Grid-Treasure-v2": -0.42269
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.9,
+            "prior_strength": 1.0
+          },
+          "mean_norm_auc": 0.318871,
+          "mean_raw_auc": -47.645539,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.078981,
+            "Acrobot-v1": -142.666,
+            "Tactical-Grid-Treasure-v2": -0.349599
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.9,
+            "prior_strength": 2.0
+          },
+          "mean_norm_auc": 0.30451,
+          "mean_raw_auc": -47.449483,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.066045,
+            "Acrobot-v1": -142.008,
+            "Tactical-Grid-Treasure-v2": -0.406493
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.98,
+            "prior_strength": 0.5
+          },
+          "mean_norm_auc": 0.326326,
+          "mean_raw_auc": -53.953949,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.152004,
+            "Acrobot-v1": -161.649,
+            "Tactical-Grid-Treasure-v2": -0.364851
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.98,
+            "prior_strength": 1.0
+          },
+          "mean_norm_auc": 0.309972,
+          "mean_raw_auc": -48.627469,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.099363,
+            "Acrobot-v1": -145.559,
+            "Tactical-Grid-Treasure-v2": -0.422771
+          }
+        },
+        {
+          "hyperparams": {
+            "gamma_d": 0.98,
+            "prior_strength": 2.0
+          },
+          "mean_norm_auc": 0.330437,
+          "mean_raw_auc": -44.483635,
+          "per_env_mean_auc": {
+            "MiniGrid-LavaGapS5-v0": 0.117453,
+            "Acrobot-v1": -133.174,
+            "Tactical-Grid-Treasure-v2": -0.394359
+          }
+        }
+      ]
+    }
+  }
+}

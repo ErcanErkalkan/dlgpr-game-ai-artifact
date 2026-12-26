@@ -1,0 +1,188 @@
+{
+  "E1": {
+    "envs": [
+      "MiniGrid-Empty-5x5-v0",
+      "MiniGrid-LavaGapS5-v0",
+      "MiniGrid-Dynamic-Obstacles-5x5-v0",
+      "CartPole-v1",
+      "Acrobot-v1",
+      "LunarLander-v3",
+      "Tactical-Grid-Treasure-v2",
+      "Tactical-Resource-Defense-v2",
+      "Tactical-Pursuit-Evasion-v2"
+    ],
+    "methods": [
+      "RB-DLGPR",
+      "GA-Only",
+      "PSO-Only",
+      "RL-A2C-Only",
+      "PPO-Matched",
+      "ERL",
+      "CEM-RL",
+      "OpenAI-ES",
+      "Static-RR",
+      "Greedy-Imp",
+      "SW-UCB",
+      "FRR-MAB",
+      "Thompson-Beta"
+    ],
+    "n_intervals": 40,
+    "budget_rollouts": 18,
+    "k_test": 20,
+    "seeds": [
+      1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+      1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019,
+      1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029
+    ]
+  },
+  "E1_TIGHT": {
+    "envs": [
+      "MiniGrid-LavaGapS5-v0",
+      "Acrobot-v1",
+      "Tactical-Grid-Treasure-v2"
+    ],
+    "methods": [
+      "RB-DLGPR",
+      "GA-Only",
+      "PSO-Only",
+      "RL-A2C-Only",
+      "PPO-Matched",
+      "ERL",
+      "CEM-RL",
+      "OpenAI-ES",
+      "Static-RR",
+      "Greedy-Imp",
+      "SW-UCB",
+      "FRR-MAB",
+      "Thompson-Beta"
+    ],
+    "n_intervals": 40,
+    "budget_rollouts": 8,
+    "k_test": 20,
+    "seeds": [
+      1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+      1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019,
+      1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029
+    ]
+  },
+  "E1_DOORKEY": {
+    "envs": [
+      "MiniGrid-DoorKey-5x5-v0"
+    ],
+    "methods": [
+      "RB-DLGPR",
+      "GA-Only",
+      "PSO-Only",
+      "RL-A2C-Only",
+      "PPO-Matched",
+      "ERL",
+      "CEM-RL",
+      "OpenAI-ES",
+      "Static-RR",
+      "Greedy-Imp",
+      "SW-UCB",
+      "FRR-MAB",
+      "Thompson-Beta"
+    ],
+    "n_intervals": 40,
+    "budget_rollouts": 18,
+    "k_test": 20,
+    "seeds": [
+      1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+      1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019
+    ]
+  },
+  "E2": {
+    "envs": [
+      "LunarLander-v3",
+      "MiniGrid-Dynamic-Obstacles-5x5-v0",
+      "Tactical-Pursuit-Evasion-v2"
+    ],
+    "guards": [
+      "static_strict",
+      "naive_relaxed",
+      "ewma_sigma",
+      "conformal_fixed",
+      "conformal_aci"
+    ],
+    "alpha_targets": [0.01, 0.05, 0.10],
+    "budgets_ms": [25.0, 50.0, 100.0],
+    "n_intervals": 100,
+    "k_test": 20,
+    "seeds": [
+      1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+      1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019
+    ]
+  },
+  "E2_DRIFT": {
+    "envs": [
+      "Tactical-Pursuit-Evasion-v2"
+    ],
+    "guards": [
+      "static_strict",
+      "naive_relaxed",
+      "ewma_sigma",
+      "conformal_fixed",
+      "conformal_aci"
+    ],
+    "alpha_targets": [0.01, 0.05, 0.10],
+    "budgets_ms": [50.0],
+    "n_intervals": 100,
+    "drift_start_interval": 50,
+    "drift_overhead_frac": 0.35,
+    "drift_jitter_prob": 0.10,
+    "drift_jitter_ms": 4.0,
+    "k_test": 20,
+    "seeds": [
+      1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+      1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019
+    ]
+  },
+  "E3": {
+    "envs": [
+      "MiniGrid-LavaGapS5-v0",
+      "Acrobot-v1",
+      "LunarLander-v3",
+      "Tactical-Grid-Treasure-v2"
+    ],
+    "ablations": [
+      "RB-DLGPR-Full",
+      "w/o-MLP",
+      "w/o-NonStationary",
+      "w/o-Context",
+      "w/o-HandoffGate",
+      "w/o-Handoff",
+      "w/o-Critic/KL",
+      "w/o-ACI"
+    ],
+    "n_intervals": 40,
+    "budget_rollouts": 18,
+    "k_test": 20,
+    "seeds": [
+      1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+      1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019,
+      1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029
+    ]
+  },
+  "E4": {
+    "envs": [
+      "MiniGrid-LavaGapS5-v0",
+      "Acrobot-v1",
+      "Tactical-Grid-Treasure-v2"
+    ],
+    "n_intervals": 40,
+    "budget_rollouts": 18,
+    "k_test": 20,
+    "seeds": [
+      1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009,
+      1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019
+    ],
+    "factors": {
+      "gamma_d": [0.80, 0.90, 0.95, 1.00],
+      "lambda_ctx": [0.00, 0.15, 0.30],
+      "tau_gate": [0.0, 0.5, 1.0],
+      "k_eval": [1, 2, 3, 5],
+      "budget_rollouts": [8, 12, 18, 30]
+    }
+  }
+}
